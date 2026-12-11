@@ -1,0 +1,6 @@
+{
+  "name": "SplitSnap — Smart Receipt & Split-Bill Scanner",
+  "description": "Zero-database, 100% browser-based receipt OCR scanner and split-bill calculator with WhatsApp sharing and local expense tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
